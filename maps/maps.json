@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "note": "新增 Lv.6+ 地圖只需在 maps 陣列新增一筆並放入對應 Tiled JSON 檔案即可無痛擴充。",
+  "maps": [
+    {
+      "id": "lv1_meadow",
+      "level": 1,
+      "name": "草原營地",
+      "theme": "meadow",
+      "file": "/maps/lv1_meadow.json",
+      "palette": {
+        "ground": "#86efac",
+        "groundAlt": "#4ade80",
+        "path": "#fde68a",
+        "obstacle": "#15803d",
+        "bg": "#166534"
+      }
+    },
+    {
+      "id": "lv2_forest",
+      "level": 2,
+      "name": "迷霧森林",
+      "theme": "forest",
+      "file": "/maps/lv2_forest.json",
+      "palette": {
+        "ground": "#5eead4",
+        "groundAlt": "#2dd4bf",
+        "path": "#d6d3d1",
+        "obstacle": "#115e59",
+        "bg": "#134e4a"
+      }
+    },
+    {
+      "id": "lv3_ruins",
+      "level": 3,
+      "name": "古代遺跡",
+      "theme": "ruins",
+      "file": "/maps/lv3_ruins.json",
+      "palette": {
+        "ground": "#fcd34d",
+        "groundAlt": "#fbbf24",
+        "path": "#e7e5e4",
+        "obstacle": "#78716c",
+        "bg": "#44403c"
+      }
+    },
+    {
+      "id": "lv4_lava",
+      "level": 4,
+      "name": "熔岩峽谷",
+      "theme": "lava",
+      "file": "/maps/lv4_lava.json",
+      "palette": {
+        "ground": "#fb923c",
+        "groundAlt": "#f97316",
+        "path": "#78716c",
+        "obstacle": "#991b1b",
+        "bg": "#450a0a"
+      }
+    },
+    {
+      "id": "lv5_sky",
+      "level": 5,
+      "name": "天空神殿",
+      "theme": "sky",
+      "file": "/maps/lv5_sky.json",
+      "palette": {
+        "ground": "#bae6fd",
+        "groundAlt": "#7dd3fc",
+        "path": "#f8fafc",
+        "obstacle": "#4338ca",
+        "bg": "#1e1b4b"
+      }
+    }
+  ]
+}
